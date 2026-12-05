@@ -1,0 +1,33 @@
+
+# Visi Produk KantinKita
+
+## 1. Gambaran Umum
+
+KantinKita merupakan sistem informasi manajemen kantin yang dirancang untuk membantu proses pengelolaan transaksi, pemesanan makanan, pengelolaan menu, dan pemantauan penjualan kantin secara lebih terstruktur.
+
+## 2. Visi Produk
+
+Membangun sistem informasi kantin yang praktis, efektif, dan mudah digunakan untuk membantu mahasiswa dalam melakukan pemesanan makanan serta membantu pengelola kantin dalam menjalankan aktivitas operasional.
+
+## 3. Tujuan Produk
+
+- Mempermudah proses pencatatan transaksi kantin.
+- Memudahkan mahasiswa dalam melakukan pemesanan makanan.
+- Memberikan informasi mengenai status pesanan.
+- Membantu pemilik stan mengelola menu dan stok makanan.
+- Membantu pengelola memantau laporan penjualan.
+
+## 4. Sasaran Pengguna
+
+- Mahasiswa sebagai pengguna layanan pemesanan.
+- Kasir sebagai pengelola transaksi.
+- Pemilik stan sebagai pengelola menu dan stok.
+- Pengelola sebagai pihak yang memantau laporan penjualan.
+
+## 5. Manfaat Produk
+
+KantinKita diharapkan dapat meningkatkan efisiensi pengelolaan kantin, mempermudah proses pemesanan, mengurangi kesalahan pencatatan transaksi, serta memberikan kemudahan akses informasi bagi seluruh pengguna.
+
+## 6. Kesimpulan
+
+KantinKita dikembangkan sebagai solusi digital untuk mendukung pengelolaan kantin yang lebih terorganisir, efektif, dan mudah diakses.
