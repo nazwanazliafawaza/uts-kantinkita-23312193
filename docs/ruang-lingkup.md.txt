@@ -42,3 +42,19 @@ KantinKita merupakan sistem informasi manajemen kantin yang membantu proses tran
 ## 5. Kesimpulan
 
 Ruang lingkup proyek KantinKita ditetapkan agar pengembangan sistem berjalan terarah sesuai kebutuhan pengguna dan tujuan proyek.
+
+
+
+## Alasan Fitur di Luar Lingkup
+
+### Integrasi Pembayaran Otomatis dengan Layanan Perbankan
+
+Fitur integrasi pembayaran otomatis dengan layanan perbankan belum dimasukkan ke dalam ruang lingkup pengembangan KantinKita pada tahap awal.
+
+Alasannya:
+1. Membutuhkan kerja sama dengan pihak bank atau penyedia layanan pembayaran.
+2. Membutuhkan sistem keamanan tambahan untuk melindungi data transaksi pengguna.
+3. Membutuhkan biaya dan waktu pengembangan yang lebih besar.
+4. Pengembangan awal akan difokuskan pada pencatatan transaksi dan pemesanan makanan terlebih dahulu.
+
+Fitur ini dapat dipertimbangkan untuk pengembangan KantinKita pada tahap berikutnya.
