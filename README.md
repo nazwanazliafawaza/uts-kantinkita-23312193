@@ -40,3 +40,49 @@ Repository ini digunakan untuk menyimpan dan mendokumentasikan pengembangan proy
 - Nama Proyek: KantinKita
 - Mata Kuliah: Proyek Perangkat Lunak
 - Jenis Kegiatan: Ujian Tengah Semester Praktik GitHub
+
+
+
+
+## 5. Cara Menggunakan Repository
+
+Repository KantinKita digunakan sebagai tempat penyimpanan dokumentasi, pencatatan kebutuhan, serta pengelolaan pekerjaan pengembangan proyek.
+
+Langkah-langkah menggunakan repository:
+
+1. Buka repository KantinKita melalui GitHub.
+2. Pilih menu Code untuk melihat seluruh berkas proyek.
+3. Buka README.md untuk mengetahui informasi umum proyek.
+4. Buka folder docs untuk membaca dokumentasi proyek.
+5. Pilih berkas dokumentasi sesuai kebutuhan, seperti visi produk, ruang lingkup, profil pengguna, kebutuhan sistem, user stories, dan acceptance criteria.
+6. Buka menu Issues untuk melihat daftar kebutuhan dan pekerjaan proyek.
+7. Gunakan label untuk mengetahui kategori, prioritas, dan status setiap Issue.
+
+## 6. Alur Pengelolaan Repository
+
+1. Membuat atau memperbarui dokumentasi proyek.
+2. Memeriksa perubahan berkas melalui GitHub Desktop.
+3. Menuliskan pesan commit sesuai perubahan yang dilakukan.
+4. Melakukan commit ke branch main.
+5. Melakukan Push origin agar perubahan tersimpan di GitHub.
+6. Memeriksa kembali hasil perubahan melalui halaman repository GitHub.
+
+## 7. Struktur Repository
+
+uts-kantinkita-23312193/
+│
+├── README.md
+│
+└── docs/
+    ├── visi-produk.md
+    ├── ruang-lingkup.md
+    ├── pengguna.md
+    ├── kebutuhan-fungsional.md
+    ├── kebutuhan-nonfungsional.md
+    ├── user-stories.md
+    └── acceptance-criteria.md
+
+## 8. Penutup
+
+Repository KantinKita menjadi pusat dokumentasi dan pengelolaan kebutuhan proyek. Dengan adanya README.md, pengguna dapat memahami tujuan proyek, mengetahui struktur berkas, serta mengikuti langkah penggunaan repository dengan lebih mudah.
+
