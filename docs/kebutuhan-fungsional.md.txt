@@ -1,0 +1,112 @@
+
+# Kebutuhan Fungsional Sistem KantinKita
+
+## 1. Pendahuluan
+
+Kebutuhan fungsional merupakan fitur atau layanan yang harus disediakan oleh sistem KantinKita untuk memenuhi kebutuhan pengguna. Sistem dirancang untuk membantu proses transaksi, pemesanan makanan, pengelolaan stok, dan pemantauan penjualan kantin.
+
+## 2. Daftar Kebutuhan Fungsional
+
+### FR-01 Login Kasir
+Sistem menyediakan fitur login agar kasir dapat masuk menggunakan username dan password yang telah terdaftar.
+
+Issue terkait: #1
+
+### FR-02 Pengelolaan Daftar Menu
+Sistem memungkinkan kasir melihat daftar menu makanan dan minuman yang tersedia di kantin.
+
+Issue terkait: #2
+
+### FR-03 Pencarian Menu
+Sistem menyediakan fitur pencarian menu berdasarkan nama makanan atau minuman.
+
+Issue terkait: #3
+
+### FR-04 Informasi Harga Menu
+Sistem menampilkan harga setiap menu agar pengguna dapat mengetahui biaya makanan atau minuman yang akan dibeli.
+
+Issue terkait: #4
+
+### FR-05 Pencatatan Transaksi
+Sistem memungkinkan kasir mencatat transaksi pembelian berdasarkan menu dan jumlah pesanan pelanggan.
+
+Issue terkait: #5
+
+### FR-06 Perhitungan Total Transaksi
+Sistem menghitung total pembayaran secara otomatis berdasarkan harga dan jumlah setiap menu yang dibeli.
+
+Issue terkait: #6
+
+### FR-07 Pencatatan Metode Pembayaran
+Sistem memungkinkan kasir mencatat metode pembayaran yang digunakan pelanggan.
+
+Issue terkait: #7
+
+### FR-08 Bukti Transaksi
+Sistem menghasilkan bukti transaksi setelah proses pembayaran selesai.
+
+Issue terkait: #8
+
+### FR-09 Pemesanan Awal (Preorder)
+Sistem memungkinkan mahasiswa melakukan pemesanan makanan sebelum datang ke kantin.
+
+Issue terkait: #9
+
+### FR-10 Pemilihan Waktu Pengambilan
+Sistem memungkinkan mahasiswa menentukan waktu pengambilan makanan yang telah dipesan.
+
+Issue terkait: #10
+
+### FR-11 Melihat Status Pesanan
+Sistem memungkinkan mahasiswa melihat perkembangan status pesanan.
+
+Issue terkait: #11
+
+### FR-12 Pembaruan Status Pesanan
+Sistem memungkinkan kasir memperbarui status pesanan sesuai proses pelayanan.
+
+Issue terkait: #12
+
+### FR-13 Penambahan Menu
+Sistem memungkinkan pemilik stan menambahkan menu makanan atau minuman baru.
+
+Issue terkait: #13
+
+### FR-14 Pengelolaan Stok
+Sistem memungkinkan pemilik stan memperbarui jumlah persediaan makanan dan minuman.
+
+Issue terkait: #14
+
+### FR-15 Validasi Ketersediaan Menu
+Sistem mencegah pengguna memesan menu yang stoknya sudah habis.
+
+Issue terkait: #15
+
+### FR-16 Laporan Penjualan Harian
+Sistem menyediakan laporan penjualan harian yang dapat dilihat oleh pengelola.
+
+Issue terkait: #16
+
+### FR-17 Penyaringan Laporan
+Sistem memungkinkan pengelola menyaring laporan penjualan berdasarkan tanggal tertentu.
+
+Issue terkait: #17
+
+### FR-18 Pembatalan Pesanan
+Sistem memungkinkan kasir membatalkan pesanan yang memenuhi aturan pembatalan.
+
+Issue terkait: #18
+
+### FR-19 Riwayat Transaksi
+Sistem menyediakan informasi riwayat transaksi atau pesanan yang pernah dilakukan pengguna.
+
+Issue terkait: #19
+
+### FR-20 Pesan Gangguan Koneksi
+Sistem menampilkan pesan yang jelas ketika koneksi terputus agar pengguna mengetahui kondisi sistem.
+
+Issue terkait: #20
+
+## 3. Kesimpulan
+
+Kebutuhan fungsional KantinKita mencakup proses login, pengelolaan menu, transaksi, preorder, pengelolaan stok, laporan penjualan, dan penanganan gangguan koneksi. Seluruh kebutuhan tersebut menjadi acuan dalam pengembangan sistem KantinKita.
