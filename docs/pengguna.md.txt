@@ -1,0 +1,65 @@
+
+# Profil Pengguna KantinKita
+
+## 1. Pendahuluan
+
+KantinKita memiliki beberapa jenis pengguna yang menggunakan sistem sesuai dengan kebutuhan dan hak akses masing-masing. Setiap pengguna memiliki peran dalam mendukung proses operasional kantin.
+
+## 2. Profil Mahasiswa
+
+**Peran:** Pengguna layanan pemesanan makanan.
+
+**Kebutuhan:**
+- Melihat daftar menu makanan dan minuman.
+- Mencari menu berdasarkan nama.
+- Melihat harga makanan dan minuman.
+- Membuat preorder makanan.
+- Memilih waktu pengambilan pesanan.
+- Melihat status pesanan.
+- Melihat riwayat transaksi.
+
+**Tujuan:** Memudahkan mahasiswa dalam memesan makanan sebelum datang ke kantin sehingga proses pemesanan menjadi lebih praktis.
+
+## 3. Profil Kasir
+
+**Peran:** Pengelola transaksi dan pesanan kantin.
+
+**Kebutuhan:**
+- Masuk ke sistem menggunakan akun terdaftar.
+- Melihat daftar menu.
+- Mencatat transaksi pembelian.
+- Menghitung total pembayaran.
+- Mencatat metode pembayaran.
+- Menghasilkan bukti transaksi.
+- Memperbarui status pesanan.
+- Membatalkan pesanan sesuai aturan.
+
+**Tujuan:** Membantu kasir mengelola transaksi dan pesanan secara lebih cepat, terstruktur, dan akurat.
+
+## 4. Profil Pemilik Stan
+
+**Peran:** Pengelola menu dan persediaan makanan.
+
+**Kebutuhan:**
+- Menambahkan menu baru.
+- Memperbarui informasi menu.
+- Memperbarui jumlah stok makanan.
+- Memantau ketersediaan menu.
+
+**Tujuan:** Memudahkan pemilik stan dalam mengelola produk dan memastikan informasi stok tetap sesuai kondisi sebenarnya.
+
+## 5. Profil Pengelola
+
+**Peran:** Pihak yang memantau aktivitas operasional kantin.
+
+**Kebutuhan:**
+- Melihat laporan penjualan harian.
+- Menyaring laporan berdasarkan tanggal.
+- Memantau jumlah transaksi.
+- Memantau total pendapatan.
+
+**Tujuan:** Membantu pengelola melakukan pemantauan dan evaluasi terhadap aktivitas penjualan kantin.
+
+## 6. Kesimpulan
+
+Setiap jenis pengguna KantinKita memiliki kebutuhan dan tanggung jawab yang berbeda. Pembagian peran tersebut bertujuan agar sistem dapat digunakan secara efektif sesuai kebutuhan masing-masing pengguna.
