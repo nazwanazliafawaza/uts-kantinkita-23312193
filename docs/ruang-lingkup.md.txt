@@ -1,0 +1,44 @@
+
+# Ruang Lingkup Proyek KantinKita
+
+## 1. Deskripsi Ruang Lingkup
+
+KantinKita merupakan sistem informasi manajemen kantin yang membantu proses transaksi, pemesanan makanan, pengelolaan menu, pengelolaan stok, dan pemantauan laporan penjualan.
+
+## 2. Fitur yang Termasuk dalam Lingkup
+
+1. Kasir dapat masuk ke dalam sistem.
+2. Kasir dapat melihat daftar menu.
+3. Pengguna dapat mencari menu berdasarkan nama.
+4. Pengguna dapat melihat harga menu.
+5. Kasir dapat mencatat transaksi.
+6. Sistem menghitung total transaksi.
+7. Kasir dapat mencatat metode pembayaran.
+8. Sistem menghasilkan bukti transaksi.
+9. Mahasiswa dapat membuat preorder makanan.
+10. Mahasiswa dapat memilih waktu pengambilan.
+11. Mahasiswa dapat melihat status pesanan.
+12. Kasir dapat memperbarui status pesanan.
+13. Pemilik stan dapat menambah menu.
+14. Pemilik stan dapat memperbarui stok.
+15. Sistem mencegah pemesanan menu yang habis.
+16. Pengelola dapat melihat laporan penjualan harian.
+17. Pengelola dapat menyaring laporan berdasarkan tanggal.
+18. Kasir dapat membatalkan pesanan sesuai aturan.
+19. Pengguna dapat melihat riwayat transaksi.
+20. Sistem memberikan pesan ketika koneksi terputus.
+
+## 3. Fitur di Luar Lingkup
+
+1. Integrasi pembayaran otomatis dengan layanan perbankan.
+2. Layanan pengiriman makanan ke alamat mahasiswa.
+
+## 4. Batasan Proyek
+
+- Sistem difokuskan pada pengelolaan kantin.
+- Pengguna sistem terdiri dari mahasiswa, kasir, pemilik stan, dan pengelola.
+- Pengembangan dilakukan berdasarkan kebutuhan proyek KantinKita.
+
+## 5. Kesimpulan
+
+Ruang lingkup proyek KantinKita ditetapkan agar pengembangan sistem berjalan terarah sesuai kebutuhan pengguna dan tujuan proyek.
