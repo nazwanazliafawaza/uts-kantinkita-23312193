@@ -1,0 +1,51 @@
+
+# Acceptance Criteria Sistem KantinKita
+
+## 1. Pendahuluan
+
+Acceptance Criteria merupakan kriteria penerimaan yang digunakan untuk menentukan apakah suatu fitur dalam sistem KantinKita telah berjalan sesuai dengan kebutuhan pengguna.
+
+## 2. Daftar Acceptance Criteria
+
+### AC-01 Login Kasir
+Issue terkait: #1 - Kasir dapat masuk ke sistem.
+
+Kriteria penerimaan:
+1. Sistem menyediakan kolom username dan password.
+2. Kasir dapat memasukkan username dan password.
+3. Sistem memvalidasi data login yang dimasukkan.
+4. Kasir berhasil masuk apabila data login benar.
+5. Sistem menampilkan pesan kesalahan apabila data login salah.
+
+### AC-02 Pencatatan Transaksi
+Issue terkait: #5 - Kasir dapat mencatat transaksi.
+
+Kriteria penerimaan:
+1. Kasir dapat memilih menu yang dibeli pelanggan.
+2. Kasir dapat memasukkan jumlah pembelian setiap menu.
+3. Sistem menyimpan informasi transaksi yang dimasukkan.
+4. Sistem menampilkan transaksi yang berhasil dicatat.
+5. Data transaksi dapat digunakan untuk proses perhitungan pembayaran.
+
+### AC-03 Mahasiswa Membuat Preorder
+Issue terkait: #9 - Mahasiswa dapat membuat preorder.
+
+Kriteria penerimaan:
+1. Mahasiswa dapat melihat daftar menu yang tersedia.
+2. Mahasiswa dapat memilih makanan atau minuman yang ingin dipesan.
+3. Mahasiswa dapat menentukan jumlah pesanan.
+4. Sistem menerima pesanan apabila menu tersedia.
+5. Sistem memberikan informasi bahwa preorder berhasil dibuat.
+
+### AC-04 Mahasiswa Melihat Status Pesanan
+Issue terkait: #11 - Mahasiswa dapat melihat status pesanan.
+
+Kriteria penerimaan:
+1. Mahasiswa dapat membuka informasi pesanan yang telah dibuat.
+2. Sistem menampilkan status pesanan.
+3. Status pesanan dapat menunjukkan proses pesanan sesuai pembaruan dari kasir.
+4. Mahasiswa dapat mengetahui apabila pesanan sudah siap diambil.
+
+## 3. Kesimpulan
+
+Acceptance Criteria digunakan sebagai acuan untuk memastikan fitur KantinKita dapat memenuhi kebutuhan pengguna. Kriteria penerimaan membantu proses pemeriksaan dan pengujian setiap fitur sebelum dinyatakan selesai.
