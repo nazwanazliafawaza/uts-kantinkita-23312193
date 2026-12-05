@@ -1,0 +1,37 @@
+
+# Kebutuhan Nonfungsional Sistem KantinKita
+
+## 1. Pendahuluan
+
+Kebutuhan nonfungsional merupakan standar kualitas yang harus dipenuhi oleh sistem KantinKita agar dapat berjalan dengan baik, aman, dan mudah digunakan oleh seluruh pengguna.
+
+## 2. Daftar Kebutuhan Nonfungsional
+
+### NFR-01 Keamanan Sistem
+Sistem harus menyediakan autentikasi login menggunakan username dan password. Sistem harus membatasi akses fitur berdasarkan hak akses pengguna.
+
+Target: Setiap pengguna hanya dapat mengakses fitur sesuai perannya.
+
+### NFR-02 Kinerja Sistem
+Sistem harus mampu menampilkan halaman dan informasi menu dengan waktu respons maksimal 3 detik pada kondisi jaringan normal.
+
+Target: Waktu respons maksimal 3 detik.
+
+### NFR-03 Kemudahan Penggunaan
+Sistem harus memiliki tampilan yang sederhana dan mudah dipahami oleh kasir, mahasiswa, dan pengelola kantin.
+
+Target: Pengguna dapat memahami navigasi utama tanpa memerlukan pelatihan khusus.
+
+### NFR-04 Ketersediaan Data
+Sistem harus menyimpan data transaksi, pesanan, menu, dan stok agar dapat diakses kembali oleh pengguna yang memiliki hak akses.
+
+Target: Data transaksi yang berhasil disimpan dapat ditampilkan kembali.
+
+### NFR-05 Keandalan Sistem
+Sistem harus memberikan pesan kesalahan yang jelas apabila terjadi gangguan koneksi atau kegagalan proses.
+
+Target: Pesan kesalahan ditampilkan ketika sistem mendeteksi gangguan.
+
+## 3. Kesimpulan
+
+Kebutuhan nonfungsional KantinKita bertujuan menjaga keamanan, kinerja, kemudahan penggunaan, ketersediaan data, dan keandalan sistem agar dapat mendukung aktivitas operasional kantin.
